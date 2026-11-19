@@ -1,0 +1,6 @@
+hello.
+the purpose of this project is to first extract all the good data at wood-database.com and put it into a local DB that i can then query and update as i like.  so far i've extracted most of the data from the various wood-database.com pages into a YAML format (some CSS paths to be fixed) and am now working on PHP pages to view the database thus populated.  next step is to process the raw import data into relational tables that will normalize and standardize the data a bit better.
+
+Collection of AI chats and other bits (for now)
+
+[Curupau](curupau)
