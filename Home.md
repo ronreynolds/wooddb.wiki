@@ -3,4 +3,5 @@ the purpose of this project is to first extract all the good data at wood-databa
 
 Collection of AI chats and other bits (for now)
 
-[Curupau](curupau)
+* [Curupau](curupau)
+* [Synonym Insanity](synonyms)
