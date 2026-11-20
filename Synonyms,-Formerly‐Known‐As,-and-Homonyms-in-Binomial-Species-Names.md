@@ -1,6 +1,6 @@
 yet another "fun" rabbit hole in dealing with "scientific names" (aka, Latin Binomial names):
 
-# in taxonomy is "syn." the same as "formerly" or do those actually mean different things; one was a name and the other is known by this other name currently?  (tho having 2 binomials to the same species seems to defeat the whole purpose)
+### in taxonomy is "syn." the same as "formerly" or do those actually mean different things; one was a name and the other is known by this other name currently?  (tho having 2 binomials to the same species seems to defeat the whole purpose)
 
 They overlap but aren't identical. "Syn." (synonym) is a formal nomenclatural term defined by the codes; "formerly" is informal and implies a temporal sequence.
 
@@ -18,7 +18,7 @@ Type-based identity — the type specimen is the anchor that makes the synonymy 
 So it's not two names for one species; it's one name plus a list of "names that were also applied to this taxon but lost."
 
 
-# is it being misused in this case?  "Chionanthus ramiflorus (syn. Olea paniculata)"
+### is it being misused in this case?  "Chionanthus ramiflorus (syn. Olea paniculata)"
 
 It's not wrong, but it's sloppy and potentially misleading. Here's why:
 
