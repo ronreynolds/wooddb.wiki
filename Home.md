@@ -5,3 +5,4 @@ Collection of AI chats and other bits (for now)
 
 * [Curupau](curupau)
 * [Synonym Insanity](synonyms)
+* [Walnut Identification](walnut)
