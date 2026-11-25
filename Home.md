@@ -11,3 +11,6 @@ Collection of AI chats and other bits (for now)
 * species-specific pages
   * [Curupau](curupau)
   * [Walnut Identification](walnut)
+* SDE-related pages
+  * [MariaDB schema](db-schema)
+  * [ETL pipeline](etl)
