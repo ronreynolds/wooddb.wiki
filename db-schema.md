@@ -1,4 +1,4 @@
-(How Normal is your Database?)[db-normal-forms]
+[How Normal is your Database?](db-normal-forms)
 
 ```mermaid
 erDiagram
