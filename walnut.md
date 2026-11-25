@@ -1,4 +1,4 @@
-> how to distinguish (given a lump of barkless wood) between the various types of walnut?  (black, paradox, english, claro, etc?)
+# how to distinguish (given a lump of barkless wood) between the various types of walnut?  (black, paradox, english, claro, etc?)
 
 Short answer: you mostly can't, reliably, from a bare lump. 
 The true _Juglans_ species overlap heavily in color and figure. 
@@ -41,7 +41,7 @@ A massive old tree from a California or Oregon orchard is more likely Claro, Eng
 Bottom line: For a random barkless lump, density + hardness will narrow it down most. Color and figure are suggestive but overlap too much for a confident ID on their own. If the piece came from a known source (orchard, specific region), that context does more than any visual test.
 
 ----
-> so paradox is an actual hybrid species and not just an english walnut trunk grafted to another walnut's root-stock?
+# so paradox is an actual hybrid species and not just an english walnut trunk grafted to another walnut's root-stock?
 
 Yes — Paradox is a true hybrid, not a graft. It's a genuine _Juglans hindsii × Juglans regia_ F1 cross, produced from seed. 
 
