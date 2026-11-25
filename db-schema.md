@@ -1,3 +1,76 @@
+```mermaid
+erDiagram
+    SPECIES ||--o{ SPECIES_PROPERTIES : "has"
+    SPECIES ||--o{ SPECIES_ENDGRAIN : "has"
+    SPECIES ||--o{ SPECIES_IMAGES : "has"
+    SPECIES ||--o{ SPECIES_RESOURCES : "has"
+
+    SPECIES {
+        int id PK
+        string genus
+        string species
+        string variety
+        string authority
+        string common_name
+        string common_name_alt
+        string genus_lower
+        string species_lower
+    }
+
+    SPECIES_PROPERTIES {
+        int id PK
+        int species_id FK
+        enum property_type
+        decimal value
+        string unit
+        string source_name
+        string source_url
+        decimal moisture_content_pct
+        string notes
+    }
+
+    SPECIES_ENDGRAIN {
+        int id PK
+        int species_id FK
+        enum wood_type
+        enum pore_size
+        enum pore_distribution
+        decimal pore_size_min_mm
+        decimal pore_size_max_mm
+        bool has_tyloses
+        bool has_christmas_trees
+        bool has_vessels
+        enum parenchyma_type
+        enum parenchyma_abundance
+        enum ray_height
+        enum ray_width
+        bool has_starch_granules
+        bool has_resin_tubes
+        bool has_interlocked_grain
+        string description
+    }
+
+    SPECIES_IMAGES {
+        int id PK
+        int species_id FK
+        string filename
+        string file_path
+        int file_size_bytes
+        enum image_type
+        string caption
+        datetime uploaded_at
+    }
+
+    SPECIES_RESOURCES {
+        int id PK
+        int species_id FK
+        enum resource_type
+        string url
+        string title
+        string notes
+    }
+```
+
 ```sql
 CREATE DATABASE IF NOT EXISTS tree_species_db;
 USE tree_species_db;
