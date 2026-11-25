@@ -1,3 +1,5 @@
+(How Normal is your Database?)[db-normal-forms]
+
 ```mermaid
 erDiagram
     SPECIES ||--o{ SPECIES_PROPERTIES : "has"
