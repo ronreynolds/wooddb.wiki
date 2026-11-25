@@ -3,7 +3,11 @@ the purpose of this project is to first extract all the good data at wood-databa
 
 Collection of AI chats and other bits (for now)
 
-* [Curupau](curupau)
-* [Synonym Insanity](synonyms)
-* [Walnut Identification](walnut)
-* [Fluorescence in Wood](fluorescence)
+* taxonomy/classification
+  * [Botanical Taxonomic Hierarchy](taxon)
+  * [Synonym Insanity](synonyms)
+* identification techniques
+  * [Fluorescence in Wood](fluorescence)
+* species-specific pages
+  * [Curupau](curupau)
+  * [Walnut Identification](walnut)
