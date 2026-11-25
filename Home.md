@@ -14,3 +14,4 @@ Collection of AI chats and other bits (for now)
 * SDE-related pages
   * [MariaDB schema](db-schema)
   * [ETL pipeline](etl)
+  * [Mermaid Diagram Sandbox](mermaid)
