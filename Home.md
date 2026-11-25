@@ -8,6 +8,7 @@ Collection of AI chats and other bits (for now)
   * [Synonym Insanity](synonyms)
 * identification techniques
   * [Fluorescence in Wood](fluorescence)
+  * [Identifying Wood](identifying-wood)
 * species-specific pages
   * [Curupau](curupau)
   * [Walnut Identification](walnut)
