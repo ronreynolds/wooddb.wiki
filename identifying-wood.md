@@ -1,8 +1,10 @@
 these lists are from the **excellent** book "Identifying Wood" by R. Bruce Hoadley
 
+there's also the [SmartWoodID](smartwoodid) page.
+
 # Anatomical Features for Wood Identification
 ## Softwoods
-* sapwood/heartwoood
+* sapwood/heartwood
   * color/visual contrast
   * width of sapwood
 * growth rings
