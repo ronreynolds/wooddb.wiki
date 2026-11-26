@@ -59,7 +59,7 @@ erDiagram
     }
 
     speciesEndgrain {
-        INT speciesId PK-FK
+        INT speciesId PK
         ENUM porosity "ring_porous|semi_ring_porous|diffuse_porous|vesselless"
         ENUM poreArrangement "tangential_bands|radial_multiseriate|diffuse|clustered|variable"
         BOOLEAN hasTyloses
@@ -74,7 +74,7 @@ erDiagram
     }
 
     speciesFeature {
-        INT speciesId PK-FK
+        INT speciesId PK
         ENUM heartwoodColorCategory "pale|yellow|golden|orange|red|brown|dark_brown|purple|black|green|blue|multi_colored|streaked"
         ENUM sapwoodColorCategory "white|pale|yellow|brown|distinct_from_heartwood"
         BOOLEAN hasHighLuster
@@ -89,7 +89,7 @@ erDiagram
     }
 
     speciesMetadata {
-        INT speciesId PK-FK
+        INT speciesId PK
         TEXT colorAndAppearance
         TEXT grainAndTexture
         TEXT rotResistance
@@ -104,8 +104,8 @@ erDiagram
     }
 
     speciesUse {
-        INT speciesId PK-FK
-        INT categoryId PK-FK
+        INT speciesId PK
+        INT categoryId PK
     }
 
     useCategory {
