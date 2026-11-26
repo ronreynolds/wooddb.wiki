@@ -9,6 +9,11 @@ Collection of AI chats and other bits (for now)
 * identification techniques
   * [Fluorescence in Wood](fluorescence)
   * [Identifying Wood](identifying-wood)
+  * [Wood Ring Porosity Rules](ring-porosity)
+  * [Specific Gravity](specific-gravity)
+  * [Wood ID Properties](wood-id-properties)
+  * [Wood ID Resources](wood-id-resources)
+  * [
 * species-specific pages
   * [Curupau](curupau)
   * [Walnut Identification](walnut)
