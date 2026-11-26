@@ -1,0 +1,25 @@
+## Wood ID Resources
+
+- books
+  - R. Bruce Hoadley (often cited as THE reference guide to wood-ID)
+    - "Understanding Wood" ([ISBN 978-1561583584](https://www.amazon.com/Understanding-Wood-Craftsmans-Guide-Technology/dp/1561583588))
+    - "Identifying Wood" ([ISBN 978-1942391046](https://www.amazon.com/Identifying-Wood-Accurate-Results-Simple/dp/0942391047))
+  - Eric Meier (of wood-database.com)
+    - "Wood!" ([ISBN 978-0982246030](https://www.wood-database.com/book/))
+      - it's sort of a watered-down version of "Understanding Wood" and the fact he doesn't mention Hoadley's books in his video AT ALL is somewhat telling (and he states that there's no other book like his even tho "Understanding Wood" came out 15 YEARS earlier)
+      - also weird is that his woods are sorted by binomial but the primary heading is their most common common name (which almost makes the order feel random)
+- web-sites
+  - [https://www.wood-database.com](https://www.wood-database.com)
+    - it really is an excellent online source; just doesn't translate that well to print (tho i imagine the print version pays better)
+  - [http://hobbithouseinc.com/personal/woodpics/](http://hobbithouseinc.com/personal/woodpics/)
+    - a bit more of a free-form collection of wood grain photos and info
+  - [https://research.fs.usda.gov/fpl/identification](https://research.fs.usda.gov/fpl/identification)
+    - mail-in (of course) service of the US Department of Forestry that will ID up to 3 samples per US citizen per year 
+    - haven't tried it yet but definitely plan to
+  - [https://research.fs.usda.gov/treesearch](https://research.fs.usda.gov/treesearch)
+    - lots of publications on wood; a couple excellent documents on wood-ID by [Dr. Alex C. Wiedenhoeft](https://research.fs.usda.gov/treesearch?text=Alex+C.+Wiedenhoeft&is_full_pub=1)
+      - [Identification of Central American, Mexican, and Caribbean Woods](https://research.fs.usda.gov/treesearch/64547) 
+        - an expansion on [Identification of Central American Woods](https://research.fs.usda.gov/treesearch/60337)
+        - from which the "WhatWood?" [Apple](https://apps.apple.com/ca/app/whatwood-central-america-ed/id6737476229) and [Android](https://play.google.com/store/apps/details?id=com.MSUwoodID.camcwoods) apps were created by Kyatt Spessert, formerly of Mississippi State
+        - other related publications by [Dr. Frank Owens](https://www.fwrc.msstate.edu/people/fco7) et al
+  - [IAWA List of Microscopic Features for Hardwood Identification](https://insidewood.lib.ncsu.edu/extras/insidewood/IAWA.Hardwood.List.pdf) (International Association of Wood Anatomists)
