@@ -146,7 +146,7 @@ erDiagram
     }
 
     importBridge {
-        INT yamlId PK-FK
+        INT yamlId PK
         INT speciesId FK
         ENUM status "pending|processing|complete|skipped|needsReview"
         TEXT errorMessage
