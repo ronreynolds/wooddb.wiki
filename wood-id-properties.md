@@ -1,0 +1,292 @@
+# Wood ID Properties
+
+- source: [IAWA List of Microscopic Features for Hardwood Identification](https://insidewood.lib.ncsu.edu/extras/insidewood/IAWA.Hardwood.List.pdf)
+- _macroscopic_ - a property that can be viewed with a 10x/14x magnifying glass (aka: "loupe") 
+- _microscopic_ - a property that requires a microscope to see
+
+## Hardwood Properties
+
+- growth rings
+  - boundaries
+    - distinct
+    - indistinct or absent
+- vessels
+  - porosity
+    - ring-porous
+    - semi-ring-porous
+    - diffuse-porous
+  - vessel arrangement
+    - tangential bands
+    - diagonal/radial pattern
+    - dendritic pattern
+  - vessel groupings
+    - exclusively solitary (90%+)
+    - radial multiples of 4 or more common
+    - clusters common
+  - Solitary vessel outline
+    - Solitary vessel outline angular
+  - Perforation plates (microscopic)
+    - Simple perforation plates
+    - Scalariform perforation plates
+      - Scalariform perforation plates with ≤ 10 bars
+      - Scalariform perforation plates with 10–20 bars
+      - Scalariform perforation plates with 20–40 bars
+      - Scalariform perforation plates with ≥ 40 bars
+    - Reticulate, foraminate, and/or other types of multiple perforation plates
+  - Intervessel pits: arrangement and size (microscopic)
+    - scalariform
+    - opposite
+    - alternate
+    - Shape of alternate pits polygonal
+    - Minute – ≤ 4 μm
+    - Small – 4–7 μm
+    - Medium – 7–10 μm
+    - Large – ≥ 10 μm
+    - Range of intervessel pit size (μm)
+  - Vestured pits
+  - Vessel–ray pitting
+    - Vessel–ray pits with distinct borders; similar to intervessel pits in size and shape throughout the ray cell
+    - Vessel–ray pits with much reduced borders to apparently simple: pits rounded or angular
+    - Vessel–ray pits with much reduced borders to apparently simple: pits horizontal (scalariform, gash-like) to vertical (palisade)
+    - Vessel–ray pits of two distinct sizes or types in the same ray cell
+    - Vessel–ray pits unilaterally compound and coarse (over 10 μm)
+    - Vessel–ray pits restricted to marginal rows
+  - Helical thickenings
+    - Helical thickenings in vessel elements present
+    - Helical thickenings throughout body of vessel element
+    - Helical thickenings only in vessel element tails
+    - Helical thickenings only in narrower vessel elements
+  - Tangential diameter of vessel lumina
+    - Mean tangential diameter of vessel lumina
+      - ≤ 50 μm
+      - 50–100 μm
+      - 100–200 μm
+      - ≥ 200 μm
+    - Mean, +/– Standard Deviation, Range, n = x
+    - Vessels of two distinct diameter classes, wood not ring-porous
+  - Vessels per square millimetre
+    - ≤ 5 vessels per square millimetre
+    - 5–20 vessels per square millimetre
+    - 20–40 vessels per square millimetre
+    - 40–100 vessels per square millimetre
+    - ≥ 100 vessels per square millimetre
+    - Mean, +/– Standard Deviation, Range, n = x
+  - Mean vessel element length
+    - ≤ 350 μm
+    - 350–800 μm
+    - ≥ 800 μm
+    - Mean, +/– Standard Deviation, Range, n = x
+  - Tyloses and deposits in vessels
+    - Tyloses common
+    - Tyloses sclerotic
+    - Gums and other deposits in heartwood vessels
+  - Wood vesselless
+    - Wood vesselless 
+- Tracheids and fibres — p. 262
+  - Vascular/vasicentric tracheids present
+  - Ground tissue fibres — p. 264
+    - Fibres with simple to minutely bordered pits
+    - Fibres with distinctly bordered pits
+    - Fibre pits common in both radial and tangential walls
+    - Helical thickenings in ground tissue fibres
+  - Septate fibres and parenchyma-like fibre bands — p. 266
+    - Septate fibres present
+    - Non-septate fibres present
+    - Parenchyma-like fibre bands alternating with ordinary fibres
+  - Fibre wall thickness — p. 268
+    - Fibres very thin-walled
+    - Fibres thin- to thick-walled
+    - Fibres very thick-walled
+  - Mean fibre lengths — p. 269
+    - ≤ 900 μm
+    - 900 –1600 μm
+    - ≥ 1600 μm
+    - Mean, +/– Standard Deviation, Range, n = x
+- Axial parenchyma — p. 270
+  - Axial parenchyma absent or extremely rare
+  - Apotracheal axial parenchyma — p. 270
+    - Axial parenchyma diffuse
+    - Axial parenchyma diffuse-in-aggregates
+  - Paratracheal axial parenchyma — p. 272
+    - Axial parenchyma scanty paratracheal
+    - Axial parenchyma vasicentric
+    - Axial parenchyma aliform
+      - Axial parenchyma lozenge-aliform
+      - Axial parenchyma winged-aliform
+    - Axial parenchyma confluent
+    - Axial parenchyma unilateral paratracheal
+  - Banded parenchyma — p. 276
+    - Axial parenchyma bands more than three cells wide
+    - Axial parenchyma in narrow bands or lines up to three cells wide
+    - Axial parenchyma reticulate
+    - Axial parenchyma scalariform
+    - Axial parenchyma in marginal or in seemingly marginal bands
+  - Axial parenchyma cell type/strand length — p. 280
+    - Fusiform parenchyma cells
+    - Two cells per parenchyma strand
+    - Four (3–4) cells per parenchyma strand
+    - Eight (5–8) cells per parenchyma strand
+    - Over eight cells per parenchyma strand
+    - Unlignified parenchyma
+- Rays — p. 282
+  - Ray width — p. 282
+    - Rays exclusively uniseriate
+    - Ray width 1 to 3 cells
+    - Larger rays commonly 4- to 10-seriate
+    - Larger rays commonly > 10-seriate
+    - Rays with multiseriate portion(s) as wide as uniseriate portions
+  - Aggregate rays — p. 284
+    - Aggregate rays
+  - Ray height — p. 284
+    - Ray height > 1 mm
+  - Rays of two distinct sizes — p. 286
+    - Rays of two distinct sizes
+  - Rays: cellular composition — p. 288
+    - All ray cells procumbent
+    - All ray cells upright and/or square
+    - Body ray cells procumbent with one row of upright and/or square marginal cells
+    - Body ray cells procumbent with mostly 2–4 rows of upright and/or square marginal cells
+    - Body ray cells procumbent with over 4 rows of upright and/or square marginal cells
+    - Rays with procumbent, square and upright cells mixed throughout the ray
+  - Sheath cells — p. 292
+    - Sheath cells
+  - Tile cells — p. 292
+    - Tile cells
+  - Perforated ray cells — p. 294
+    - Perforated ray cells
+  - Disjunctive ray parenchyma cell walls — p. 294
+    - Disjunctive ray parenchyma cell walls
+  - Rays per millimetre — p. 296
+    - ≤ 4 / mm
+    - 4–12 / mm
+    - ≥ 12 / mm
+  - Wood rayless — p. 297
+    - Wood rayless
+- Storied structure — p. 298
+  - All rays storied
+  - Low rays storied, high rays non-storied.
+  - Axial parenchyma and/or vessel elements storied
+  - Fibres storied
+  - Rays and/or axial elements irregularly storied
+  - Number of ray tiers per axial mm
+- Secretory elements and cambial variants — p. 300
+  - Oil and mucilage cells — p. 300
+    - Oil and/or mucilage cells associated with ray parenchyma
+    - Oil and/or mucilage cells associated with axial parenchyma
+    - Oil and/or mucilage cells present among fibres
+  - Intercellular canals — p. 302
+    - Axial canals in long tangential lines
+    - Axial canals in short tangential lines
+    - Axial canals diffuse
+    - Radial canals
+    - Intercellular canals of traumatic origin
+  - Tubes / tubules — p. 306
+    - Laticifers or tanniniferous tubes
+  - Cambial variants — p. 308
+    - Included phloem, concentric
+    - Included phloem, diffuse
+    - Other cambial variants
+- Mineral inclusions — p. 310
+  - Prismatic crystals — p. 310
+    - Prismatic crystals present
+      - Prismatic crystals in upright and/or square ray cells
+      - Prismatic crystals in procumbent ray cells
+      - Prismatic crystals in radial alignment in procumbent ray cells
+      - Prismatic crystals in chambered upright and/or square ray cells
+      - Prismatic crystals in non-chambered axial parenchyma cells
+      - Prismatic crystals in chambered axial parenchyma cells
+      - Prismatic crystals in fibres
+  - Druses — p. 313
+    - Druses present
+      - Druses in ray parenchyma cells
+      - Druses in axial parenchyma cells
+      - Druses in fibres
+      - Druses in chambered cells
+  - Other crystal types — p. 313
+    - Raphides
+    - Acicular crystals
+    - Styloids and/or elongate crystals
+    - Crystals of other shapes (mostly small)
+    - Crystal sand
+  - Other diagnostic crystal features — p. 315
+    - More than one crystal of about the same size per cell or chamber
+    - Two distinct sizes of crystals per cell or chamber
+    - Crystals in enlarged cells
+    - Crystals in tyloses
+    - Cystoliths
+  - Silica — p. 318
+    - Silica bodies present
+      - Silica bodies in ray cells
+      - Silica bodies in axial parenchyma cells
+      - Silica bodies in fibres
+    - Vitreous silica
+- Non-anatomical information — p. 321
+  - Geographical distribution — p. 321
+    - Europe and temperate Asia (Brazier and Franklin region 74)
+      - Europe, excluding Mediterranean
+      - Mediterranean including Northern Africa and Middle East
+      - Temperate Asia (China), Japan, USSR
+    - Central South Asia
+      - India, Pakistan, Sri Lanka
+      - Burma
+    - Southeast Asia and the Pacific
+      - Thailand, Laos, Vietnam, Cambodia (Indochina)
+      - Indomalesia: Indonesia, Philippines, Malaysia, Brunei, Papua New Guinea, and Solomon Islands
+      - Pacific Islands (including New Caledonia, Samoa, Hawaii, and Fiji)
+    - Australia and New Zealand
+      - Australia
+      - New Zealand
+    - Tropical mainland Africa and adjacent islands 
+      - Tropical Africa
+      - Madagascar & Mauritius, Réunion & Comores
+    - Southern Africa (south of the Tropic of Capricorn)
+    - North America, north of Mexico
+    - Neotropics and temperate Brazil
+      - Mexico and Central America
+      - Caribbean
+      - Tropical South America
+      - Southern Brazil
+    - Temperate South America including Argentina, Chile, Uruguay, and S. Paraguay
+  - Habit — p. 321
+    - Tree
+    - Shrub
+    - Vine/liana
+  - Wood of commercial importance — p. 322
+    - Wood of commercial importance
+  - Specific gravity — p. 322
+    - Basic specific gravity low, ≤ 0.40
+    - Basic specific gravity medium, 0.40–0.75
+    - Basic specific gravity high, ≥ 0.75
+  - Heartwood colour — p. 323
+    - Heartwood colour darker than sapwood colour
+    - Heartwood basically brown or shades of brown
+    - Heartwood basically red or shades of red
+    - Heartwood basically yellow or shades of yellow
+    - Heartwood basically white to grey
+    - Heartwood with streaks
+    - Heartwood not as above
+  - Odour — p. 325
+    - Distinct odour
+  - Heartwood fluorescence — p. 325
+    - Heartwood fluorescent
+  - Water & ethanol extracts: fluorescence & colour — p. 326
+    - Water extract fluorescent
+    - Water extract basically colourless to brown or shades of brown
+    - Water extract basically red or shades of red
+    - Water extract basically yellow or shades of yellow
+    - Water extract not as above
+    - Ethanol extract fluorescent
+    - Ethanol extract basically colourless to brown or shades of brown
+    - Ethanol extract basically red or shades of red
+    - Ethanol extract basically yellow or shades of yellow
+    - Ethanol extract not as above
+  - Froth test — p. 327
+    - Froth test positive
+  - Chrome Azurol-S test — p. 328
+    - Chrome Azurol-S test positive
+  - Burning splinter test — p. 328
+    - Splinter burns to charcoal
+    - Splinter burns to a full ash: Colour of ash bright white
+    - Splinter burns to a full ash: Colour of ash yellow-brown
+    - Splinter burns to a full ash: Colour of ash other than above
+    - Splinter burns to a partial ash
