@@ -33,7 +33,7 @@ erDiagram
     }
 
     speciesMaterialProperty {
-        INT speciesId PK-FK
+        INT speciesId PK
         DECIMAL densityMin "kg/m3"
         DECIMAL densityMax "kg/m3"
         DECIMAL sgBasicMin
