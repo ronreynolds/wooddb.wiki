@@ -136,14 +136,15 @@ erDiagram
         ENUM imageType "endgrain|tangential|radial|sawn|bark|other"
         VARCHAR caption
     }
-
-    woodYamlImport {
-        INT id PK
-        VARCHAR latinBinomial
-        DATETIME importDate
-        TEXT sourceJson
-        BOOLEAN processed
-    }
+    subgraph import
+        woodYamlImport {
+            INT id PK
+            VARCHAR latinBinomial
+            DATETIME importDate
+            TEXT sourceJson
+            BOOLEAN processed
+        }
+    end
 
     importBridge {
         INT yamlId PK
