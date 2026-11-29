@@ -17,6 +17,7 @@ Collection of AI chats and other bits (for now)
   * [Curupau](curupau)
   * [Walnut Identification](walnut)
 * SDE-related pages
+  * [MariaDB types](db-types)
   * [MariaDB schema](db-schema)
   * [ETL pipeline](etl)
   * [Mermaid Diagram Sandbox](mermaid)
