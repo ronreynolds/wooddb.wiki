@@ -6,6 +6,8 @@ there's also the [Review of Macroscopic Features for Hardwood and Softwood ID](w
 
 there's also [Wood-Database Hardwood](https://www.wood-database.com/wood-articles/hardwood-anatomy/) and [Wood-Database Softwood](https://www.wood-database.com/wood-articles/softwood-anatomy/) pages.
 
+there's also the [Hobbit House Glossary](https://hobbithouseinc.com/personal/woodpics/_figureandgrainterms.htm) tho it's poorly formatted but at least it's alphabetized?  
+
 # Anatomical Features for Wood Identification
 ## Softwoods
 * sapwood/heartwood
