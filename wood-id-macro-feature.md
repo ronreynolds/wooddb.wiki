@@ -1,66 +1,131 @@
-[source - IAWA Journal 36(2), 2015](https://research.fs.usda.gov/download/treesearch/49716.pdf)
-combined macro ID properties from many sources (including Hoadley)
+# Macroscopic Features for Wood Identification
+this list is taken from table 2 of [IAWA Journal 36(2), 2015](https://research.fs.usda.gov/download/treesearch/49716.pdf), pages 221-225 (pages 14-18 of the PDF) and it's presented in an outline rather than table format so it flows better (IMHO).
 
-# Table 1
-Characters and character definitions used by authors in six macroscopic identification publications (FPRL 1952, Hoadley 1990, Ilic 1990,  CITES 2002, Richter & Oelker 2002, Wiedenhoeft 2011) presented in the framework of the IAWA standard lists of microscopic features for hardwood and softwood identification (IAWA 1989, 2004). 
-Implied plane of observation is transverse, if different or multiple planes are present, they are indicated in the "Definitions/Notes" column as TR (transverse), TLS (tangential), RLS (radial).
+## Planes
+* TR - Transverse Plane
+  * This plane is cut perpendicular to the tree’s longitudinal axis (end grain). ⁠ 
+  * It is the most diagnostic view for identification, revealing growth rings, pore arrangement, and the pith at the center. ⁠ 
+  * It shows the radial and tangential dimensions of cells but provides no information about variations along the trunk's length. ⁠
+* RLS - Radial Plane
+  * This is a longitudinal plane that passes through the pith and extends toward the bark (often called quarter-sawn). ⁠ 
+  * It exposes the rays as long, horizontal bands or "flecks" and shows the axial tissues (vessels, fibers) cut lengthwise. ⁠ 
+  * This view is critical for observing ray cell composition, crossfield pitting, and the full height of rays. ⁠ 
+* TLS - Tangential Plane
+  * This is a longitudinal plane tangent to the growth rings, running parallel to the trunk but offset from the center (often called flat-sawn). ⁠ 
+  * It reveals the width and height of rays as lens-shaped or short vertical dashes, and growth rings appear as U-shaped or V-shaped "cathedral" figures. ⁠
 
-## Anatomical Features
-### Hardwood
-| Structure | Property (IAWA #) | Character | Definitions / Notes |
-| Growth rings | Growth ring boundaries (1-2) | | distinct / indistinct |
-| | Growth ring per cm | | many / few |
-| | Growth ring width  | | narrow |
-| | Growth ring shape  | | fluted / irregular contour |
-| Vessels | Number of rows of earlywood vessels | | single row / multiple layer (with numerical quantification) |
-| | Porosity (3-5) | | ring-porous / semi-ring-porous / diffuse porous (TR, TLS) |
-| | Arrangement (6) | in tangential bands | |wavy bands (TR, jagged pattern on TLS) |
-| | Arrangement (7) | in diagonal/radial pattern | diagonal and radial pattern distinct |
-| | Arrangement (8) | in dendritic pattern | dendritic or flamelike patches |
-| | Groupings (9) | solitary | pore multiples < 2% |
-| | Groupings (10) | radial multiples | short (2-3), 4+ (chains) |
-| | Groupings (11) | clusters common | 3+ vessels having radial and tangential common walls |
-| | Frequency (46-50) | per square mm | <4 / 4-12 / 13+ |
-| | Perforation plates (13-14) | perforation plates | simple/multiple (TR, RLS) |
-| | Size (40-43) | tangential diameter | small (vis with lens; <80µm), medium (just vis w/ eye), large (vis with eye; >130µm) |
-| | Size | earlywood pore diameter | (H) |
-| | Contents(56) | tyloses | abundant |
-| | Contents(58) | deposits | white and yellow (TR, TLS, RLS); powders/gums or resins | 
-| | Shape | | oval/round |
-| | Wall thickness | | thick-walled |
-| | Arrangement uniformity | | regular / irregular |
-| | Latewood pore visibility | | visible / invisible |
-| Tracheids | Vasicentric/vascular tracheids (60) | lighter tissue | term used to avoid problem of using 'axial parenchyma' when the lighter visible in TR section is actually made of tracheids |
-| Axial parenchyma | Absence | | none |
-| | Distribution (76-77) | diffuse/diffuse-in-aggregates |
-| | Distribution (78-79) | vasicentric | paratracheal | 
-| | Distribution (80) | aliform | lozenge + winged + confluent |
-| | Distribution (81) | lozenge-aliform | lozenge-aliform paratracheal |
-| | Distribution (82) | winged-aliform | aliform paratracheal |
-| | Distribution (83) | confluent | paratracheal confluent |
-| | Distribution (85-86) | banded | banded/wavy |
-| | Distribution (89) | marginal | marginal |
-| | Distribution (85-86) | width | narrow / wide |
-| | Distribution (87-88) | aliform | retriculate / irregular / closely spaced |
-| | Distribution | presence/absence | in earlywood or latewood zone |
-| | Distribution | extension | regular-irregular lines / short-long lines / short-long wings |
-| Rays | Width (96-99) | | visible / ... / distinct (H) |
-| | Ray-vessel width ratio | | narrower / same width / larger than largest pores |
-| | Aggregate rays (101) | | relatively few; may be sporadic distribution (TLS) |
-| | Rays of two distinct sizes (103) | | |
-| | Cellular composition (104-109) | | |
-| | Rays per mm (114-116) | ray number/spacing | few / normal / numerous |
-| | Distribution | | |
-| | Storied (118) | | coarse / medium / fine (TLS) |
-| | Arrangement of tiers (122) | | |
-| | | | |
-| | | | |
-| | | | |
-| | | | |
-| | | | |
+## Features/Characters for Wood ID
+* Anatomical Features
+  * Hardwood
+    * Growth Rings
+      * distinct = present/absent/variable
+      * per cm = #
+    * Vessels
+      * Porosity 
+        * diffuse porous = present/absent/variable
+        * semi-ring porous = present/absent/variable
+        * ring porous = present/absent/variable
+        * # or rows of earlywood pores = 1/>1/variable/NA
+        * widest tangential spacing between earlywood vessels = ?
+      * Arrangement
+        * vessels in tangential bands = present/absent/variable
+        * vessels in radial pattern = present/absent/variable
+        * vessels in diagonal pattern (echelon) = present/absent/variable
+        * vessels in dendritic pattern (flame-like) = present/absent/variable 
+      * Groupings
+        * solitary and in radial multiples of 2-3 vessels = present/absent/variable
+        * exclusively solitary (90%+) = present/absent/variable
+        * radial multiples of 4 or more common = present/absent/variable
+        * clusters common = present/absent/variable
+      * Frequency
+        * <= 5 vessels/mm2 = present/absent/variable
+        * 6-20 vessels/mm2 = present/absent/variable
+        * >20 vessels/mm2 = present/absent/variable
+      * Vessel diameter/pore visibility
+        * small (not visible to eye; <80um) = present/absent/variable
+        * medium (just visible to eye; 80-130um) = present/absent/variable
+        * large (easily visible to eye; >130um) = present/absent/variable
+      * Latewood visibility
+        * latewood pores large, individually distinct, and few enough to be counted = present/absent/variable/na
+      * Vesselless bands
+        * Vesselless tangential bands = present/absent
+      * Tyloses
+        * Tyloses common = present/absent/variable (TR, TLS, RLS)
+        * Vessel deposits
+          * gums and other deposits in heartwood vessels (TR, TLS, RLS) = present/absent/variable
+          * deposits white (TR, TLS, RLS) = present/absent/variable
+          * deposits yellow (TR, TLS, RLS) = present/absent/variable
+          * deposits dark (TR, TLS, RLS) = present/absent/variable
+      * Axial parenchyma
+        * Distribution
+          * Diffuse = present/absent/variable
+          * Diffuse-in-aggregates = present/absent/variable
+          * Vasicentric = present/absent/variable
+          * Lozenge-aliform = present/absent/variable/unilateral
+          * Winged-aliform = present/absent/variable/unilateral
+          * Confluent = present/absent/variable/unilateral
+          * Banded = majority wide/majority narrow/variable/absent
+          * Banded parenchyma distribution = homogeneous/in latewood only/in earlywood only/NA
+          * Parenchyma bands wider than rays = present/absent/variable
+          * Parenchyma in marginal or seemly marginal bands = present/absent/variable
+          * Reticulate = present/absent/variable
+          * Scalariform = present/absent/variable
+          * Festooned = present/absent/variable
+          * Predominant parenchyma pattern = Absent / diffuse / diffuse-in-aggregates / vasicentric / lozenge-aliform / winged-aliform / confluent / banded / reticulate / scalariform / festooned
+      * Rays
+        * Width
+          * Ray visibility to the naked on on the TR = not visible/all visible/only larger rays visible
+          * Ray visibility to the naked eye on TLS = not visible/visible
+          * Ratio of larger ray width to wider pore diameter = rays narrower than pores/rays as wide or wider than pores
+          * Noded rays = present/absent/variable
+        * Storying = absent/regular-coarse/regular-fine/irregular-coarse/irregular-fine
+        * Height (TLS) = highest rays <5mm / >5mm 
+        * Rays/mm = <=4mm / 5-12mm / >12mm / NA
+        * Wood rayless = present/absent
+      * Fibers in radial arrangement = present/absent
+      * Canals
+        * Axial canals = absent/diffuse/in short tangential lines/in long tangential lines
+        * Traumatic canals = present/absent
+        * Radial canals (TLS) = present/absent
+      * Phloem = absent/diffuse/concentric
+  * Softwood
+    * Growth rings
+    * Axial canals = large/small/absent
+    * Axial parenchyma = scarce diffuse/tangentially zonate/absent (if visible with lens)
+* Non-structural features
+  * Hardwood and softwood
+    * Heartwood
+      * Color
+        * darker than sapwood = present/absent
+        * brownish  = present/absent
+        * reddish = present/absent
+        * yellowish = present/absent
+        * white/grey = present/absent
+        * with streaks = present/absent
+      * Density(SG) = low(<0.40g/cm3)/medium(0.40-0.75g/cm3)/high(>0.75g/cm3)
+      * Odor = absent/distinct-pleasant/distinct-unpleasant
+      * Oily surface = present/absent
+    * Habit = tree/shrub/vine
+    * Geographical distribution = lots of different places
+  * Hardwood
+    * Heartwood
+      * Surface fluorescence
+        * Fluorescence color = absent/basically yellow/basically green/other colors/variable
+        * Fluorescence intensity = weak/strong/none
+      * Extractives
+        * Water extract color = colorless/brownish/redish/yellowish/other
+        * Water extract fluorescence = absent/basically blue/basically green/bluish-green/variable
+        * Ethanol extract color = colorless/brownish/redish/yellowish/other
+        * Ethanol extract fluorescence = absent/basically blue/basically green/bluish-green/variable
+      * Froth test in water = positive/weakly positive/negative
+      * Splinter burns to = charcoal/partial ash/full ash (white)/full ash (yellow-brown)/full ash (other) 
+    * Chrome Azurol-S test = positive/negative
+    * Grain
+      * Interlocking grain = present/absent
+    * Surface marks
+      * Pith flecks = present/absent
+      * Gum deposits = present/absent
+      * Kino veins = present/absent
+      * Pitch pockets = present/absent
+ 
 
-
-
-### Softwood
-
-### Hardwood and Softwood
