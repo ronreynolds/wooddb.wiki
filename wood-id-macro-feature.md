@@ -19,13 +19,13 @@ this list is taken from table 2 of [IAWA Journal 36(2), 2015](https://research.f
   * Hardwood
     * Growth Rings
       * distinct = present/absent/variable
-      * per cm = #
+      * per cm = <number>
     * Vessels
       * Porosity 
         * diffuse porous = present/absent/variable
         * semi-ring porous = present/absent/variable
         * ring porous = present/absent/variable
-        * # or rows of earlywood pores = 1/>1/variable/NA
+        * number or rows of earlywood pores = 1/>1/variable/NA
         * widest tangential spacing between earlywood vessels = ?
       * Arrangement
         * vessels in tangential bands = present/absent/variable
