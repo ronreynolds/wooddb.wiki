@@ -13,6 +13,7 @@ Collection of AI chats and other bits (for now)
   * [Specific Gravity](specific-gravity)
   * [Wood ID Properties](wood-id-properties)
   * [Wood ID Resources](wood-id-resources)
+  * [Wood ID Glossary](wood-id-glossary)
 * species-specific pages
   * [Curupau](curupau)
   * [Walnut Identification](walnut)
