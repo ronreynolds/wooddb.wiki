@@ -4,6 +4,8 @@ there's also the [SmartWoodID](smartwoodid) page.
 
 there's also the [Review of Macroscopic Features for Hardwood and Softwood ID](wood-id-macro-feature).
 
+there's also [Wood-Database Hardwood](https://www.wood-database.com/wood-articles/hardwood-anatomy/) and [Wood-Database Softwood](https://www.wood-database.com/wood-articles/softwood-anatomy/) pages.
+
 # Anatomical Features for Wood Identification
 ## Softwoods
 * sapwood/heartwood
