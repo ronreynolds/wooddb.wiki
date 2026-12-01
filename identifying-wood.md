@@ -2,6 +2,8 @@ these lists are from the **excellent** book "Identifying Wood" by R. Bruce Hoadl
 
 there's also the [SmartWoodID](smartwoodid) page.
 
+there's also the [Review of Macroscopic Features for Hardwood and Softwood ID](wood-id-macro-feature).
+
 # Anatomical Features for Wood Identification
 ## Softwoods
 * sapwood/heartwood
