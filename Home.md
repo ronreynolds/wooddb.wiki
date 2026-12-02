@@ -15,6 +15,7 @@ Collection of AI chats and other bits (for now)
   * [Wood ID Resources](wood-id-resources)
   * [Wood ID Glossary](wood-id-glossary)
   * [Wood Anatomical Features](wood-id-anatomy)
+  * [IAWA Glossary of Wood Anatomy](wood-id-iawa-glossary)
 * species-specific pages
   * [Curupau](curupau)
   * [Walnut Identification](walnut)
