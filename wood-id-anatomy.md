@@ -5,13 +5,13 @@ A surprising amount of wood anatomy is visible without any reagents. Here's what
 **Naked eye, clean cut surface:**
 
 - **Pore distribution** — the big one. Ring-porous (oak, ash, elm): large earlywood pores in a distinct band. Semi-ring-porous (walnut, hickory): gradual gradient. Diffuse-porous (maple, cherry, birch): uniform, small. This single feature narrows the field enormously.
-- **Tyloses in large pores** — the callback to our earlier conversation. White oak heartwood pores are *plugged* (you see a pale, solid "fleck" in each large pore); red oak pores are *open* (you see into them). That's a tylose vs. no-tylose distinction made entirely by eye.
+- **Tyloses in large pores** — White oak heartwood pores are *plugged* (you see a pale, solid "fleck" in each large pore); red oak pores are *open* (you see into them). That's a tylose vs. no-tylose distinction made entirely by eye.
 - **Medullary ray width** — oak, beech, and sycamore have wide rays visible as tan/white streaks radiating from pith to bark on end grain. On a quarter-sawn face they produce the classic "ray fleck" or "silver grain."
 - **Heartwood / sapwood color contrast** — obvious in species like red oak, black walnut, or sweetgum; absent or subtle in others (a diagnostic in itself).
 - **Growth ring boundaries** — earlywood/latewood color or density bands, visible as concentric rings on end grain or as parallel bands on a flat-sawn face.
 - **Resin canals** (softwoods) — small dark or whitish dots on end grain, dark streaks on tangential faces. Pine and Douglas-fir are the obvious examples.
 - **Streaky heartwood** — dark mineral streaks in black locust, black cherry, or eucalypt.
-- **Figure** — cathedral grain, fiddleback, burl, bird's-eye (the last is really a ray figure visible as small dark spots on a flat-sawn surface).
+- **Figure** — cathedral grain, fiddleback, burl, bird's-eye.
 
 **Hand lens (10–15×) adds:**
 
