@@ -1,4 +1,4 @@
-copied (and then marked up with a little markdown) from the text.zip version at (JWRS.org)[https://www.jwrs.org/kenkyu/wa_wp/glossary/iawa_glossary.html] English version.
+copied (and then marked up with a little markdown) from the text.zip version at [JWRS.org](https://www.jwrs.org/kenkyu/wa_wp/glossary/iawa_glossary.html).
 
 # MULTILINGUAL GLOSSARY OF TERMS USED IN WOOD ANATOMY
 
