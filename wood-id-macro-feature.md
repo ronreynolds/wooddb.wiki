@@ -19,7 +19,7 @@ this list is taken from table 2 of [IAWA Journal 36(2), 2015](https://research.f
   * Hardwood
     * Growth Rings
       * distinct = present/absent/variable
-      * per cm = <number>
+      * per cm = (so growth condition dependent is it even useful?)
     * Vessels
       * Porosity 
         * diffuse porous = present/absent/variable
@@ -38,15 +38,15 @@ this list is taken from table 2 of [IAWA Journal 36(2), 2015](https://research.f
         * radial multiples of 4 or more common = present/absent/variable
         * clusters common = present/absent/variable
       * Frequency
-        * <= 5 vessels/mm2 = present/absent/variable
-        * 6-20 vessels/mm2 = present/absent/variable
-        * >20 vessels/mm2 = present/absent/variable
+        * <= 5 vessels/mm² = present/absent/variable
+        * 6-20 vessels/mm² = present/absent/variable
+        * \>20 vessels/mm² = present/absent/variable
       * Vessel diameter/pore visibility
-        * small (not visible to eye; <80um) = present/absent/variable
-        * medium (just visible to eye; 80-130um) = present/absent/variable
-        * large (easily visible to eye; >130um) = present/absent/variable
+        * small (not visible to eye; <80µm) = present/absent/variable
+        * medium (just visible to eye; 80-130µm) = present/absent/variable
+        * large (easily visible to eye; \>130µm) = present/absent/variable
       * Latewood visibility
-        * latewood pores large, individually distinct, and few enough to be counted = present/absent/variable/na
+        * latewood pores large, individually distinct, and few enough to be counted = present/absent/variable/NA
       * Vesselless bands
         * Vesselless tangential bands = present/absent
       * Tyloses
@@ -79,8 +79,8 @@ this list is taken from table 2 of [IAWA Journal 36(2), 2015](https://research.f
           * Ratio of larger ray width to wider pore diameter = rays narrower than pores/rays as wide or wider than pores
           * Noded rays = present/absent/variable
         * Storying = absent/regular-coarse/regular-fine/irregular-coarse/irregular-fine
-        * Height (TLS) = highest rays <5mm / >5mm 
-        * Rays/mm = <=4mm / 5-12mm / >12mm / NA
+        * Height (TLS) = highest rays <5mm / \>5mm 
+        * Rays/mm = <=4mm / 5-12mm / \>12mm / NA
         * Wood rayless = present/absent
       * Fibers in radial arrangement = present/absent
       * Canals
@@ -102,7 +102,7 @@ this list is taken from table 2 of [IAWA Journal 36(2), 2015](https://research.f
         * yellowish = present/absent
         * white/grey = present/absent
         * with streaks = present/absent
-      * Density(SG) = low(<0.40g/cm3)/medium(0.40-0.75g/cm3)/high(>0.75g/cm3)
+      * Density(SG) = low(<0.40g/cm³)/medium(0.40-0.75g/cm³)/high(\>0.75g/cm³)
       * Odor = absent/distinct-pleasant/distinct-unpleasant
       * Oily surface = present/absent
     * Habit = tree/shrub/vine
