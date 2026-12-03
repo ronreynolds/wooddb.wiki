@@ -1,2 +1,2 @@
-  * [Synonym Insanity](/nomenclature-synonyms)
-  * [Botanical Taxonomic Hierarchy](/nomenclature-taxon)
+  * [Synonym Insanity](nomenclature-synonyms)
+  * [Botanical Taxonomic Hierarchy](nomenclature-taxon)
