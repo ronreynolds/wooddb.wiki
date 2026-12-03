@@ -1,1 +1,1 @@
-Ron's Wood-ID Wiki - Footer
+Ron's Wood-ID Wiki and data-gathering project
