@@ -1,3 +1,4 @@
+# Synonyms, "Formerly Known As," and Homonyms in Binomial Species Names
 yet another "fun" rabbit hole in dealing with "scientific names" (aka, Latin Binomial names):
 
 ### in taxonomy is "syn." the same as "formerly" or do those actually mean different things; one was a name and the other is known by this other name currently?  (tho having 2 binomials to the same species seems to defeat the whole purpose)

@@ -1,0 +1,5 @@
+  * [DB Normal Forms](/sde-db-normal-forms)
+  * [MariaDB types](/sde-db-types)
+  * [MariaDB schema](/sde-db-schema)
+  * [ETL pipeline](/sde-etl-pipeline)
+  * [Mermaid Diagram Sandbox](/sde-mermaid)

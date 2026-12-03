@@ -1,4 +1,4 @@
-_this page is primarily built from Q&A with the Brave Search AI.  (https://search.brave.com/ask)  i switched to it from Copilot because M$ started putting quota limits and throttling and it was getting really frustrating.  also since it doesn't have as much context on me the answers aren't quite so personalized (which gets weird after a while; sometimes you want to talk to a stranger)._
+
 
 # how to distinguish (given a lump of barkless wood) between the various types of walnut?  (black, paradox, english, claro, etc?)
 
