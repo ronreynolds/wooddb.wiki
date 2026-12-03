@@ -1,4 +1,4 @@
-* [Nomenclature](/nomenclature-home)
+* [Nomenclature](nomenclature-home)
   * [Synonym Insanity](/nomenclature-synonyms)
   * [Botanical Taxonomic Hierarchy](/nomenclature-taxon)
 * [SDE-related](/sde-home)
