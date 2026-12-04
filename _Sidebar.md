@@ -12,7 +12,11 @@
   * [Features](wood-id-features)
   * [Fluorescence](wood-id-fluorescence)
   * [Glossary](wood-id-glossary)
-  * [IAWA-Glossary](wood-id-iawa-glossary)
+  * IAWA Resources
+    * [Glossary](wood-id-iawa-glossary)
+    * [Hardwood Features](wood-id-iawa-hardwood-features)
+    * [InsideWood DB](wood-id-iawa-insidewood)
+    * [Softwood Features](wood-id-iawa-softwood-features)
   * [Macroscopic Features](wood-id-macro-feature)
   * [Properties](wood-id-properties)
   * [Resources](wood-id-resources)
@@ -21,4 +25,5 @@
   * [Specific Gravity](wood-id-specific-gravity)
 * [Wood-Info](wood-info-home)
   * [Curupau](wood-info-curupau)
+  * [Hickory](wood-info-hickory)
   * [Walnut](wood-info-walnut)

@@ -1,4 +1,5 @@
 * [Home](Home)
   * [Wood Info](wood-info-home)
     * [Curupau](wood-info-curupau)
+    * [Hickory](wood-info-hickory)
     * [Walnut](wood-info-walnut)
