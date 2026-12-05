@@ -18,7 +18,7 @@ A typical query enters space-delimited alphanumeric codes, such as `1p 5p 13r 22
 
 all these codes are laid out in [IAWA Hardwood Features](wood-id-iawa-hardwood-features) and [IAWA Softwood Features](wood-id-iawa-softwood-features).
 
-# Diagnostic IAWA Microscopic Features in the InsideWood Hardwood Database
+## Diagnostic IAWA Microscopic Features in the InsideWood Hardwood Database
 from just below [here](https://casrai.org/guides/insidewood#sources)
 
 *Comparative occurrence frequencies, database counts, anatomical observation planes, and diagnostic identification utility of key IAWA microscopic wood features across hardwood records in InsideWood, compiled from Wheeler et al. (2020) and InsideWood database records.*
@@ -47,6 +47,11 @@ Ray Width | 99 | Larger rays commonly greater than 10-seriate | Tangential | 6.8
 Storied Structure | 118 | All rays storied | Tangential | 7.1 | 523 | Exceptional diagnostic anchor; strong indicator of specialized advanced hardwoods
 Secretory Structures | 127 | Axial canals in concentric lines | Transverse | 2.1 | 155 | Critical diagnostic marker for Dipterocarpaceae and related timber families
 
-# A few URLs to look at later
-* [Modern Hardwood Taxononym by Genus (letter A)](https://insidewood.lib.ncsu.edu/taxtree/typeofwood/MH/letter/a/taxtype/genus?0)
-* [Modern Softwood Taxononym by Genus (letter A)](https://insidewood.lib.ncsu.edu/search?-1.-taxonomyMSGenusTreePage)
+## How to get All the Things out of InsideWood DB
+start [here](https://insidewood.lib.ncsu.edu/search) and, using 4 queries (all with 0 mismatches), have the system email to you 
+the TSVs of all the modern wood data.
+* `1p` + "Search Modern Hardwood" - you get all the hardwoods with distinct growth ring boundaries
+* `1p` + "Search Modern Softwood" - you get all the softwoods with distinct growth ring boundaries
+* `1a` + "Search Modern Hardwood" - you get all the hardwoods you didn't get with the first query (and possibly duplicates)
+* `1a` + "Search Modern Softwood" - you get all the softwoods you didn't get with the second query (and possibly duplicates)
+that's it.  working on the [model](.../tree/main/src/main/java/com/ronreynolds/wooddb/data/insidewood/), [parser/importer](../tree/main/src/main/java/com/ronreynolds/wooddb/importer/InsideWoodImporter.java) and [DB schema](../tree/main/sql/create-insidewood-import.sql) for these now.
