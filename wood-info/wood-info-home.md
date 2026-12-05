@@ -1,0 +1,2 @@
+add got-wood links to the various woods (once they're all imported); start with these wood-info links - https://www.turningblanks.net/blogs/wood-species-details
+and then see if we can add links to the blanks made from these woods (tho, of course, the offerings will change but perhaps the URLs will be somewhat durable).
