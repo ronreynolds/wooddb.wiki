@@ -5,3 +5,4 @@
     * [MariaDB schema](sde-db-schema)
     * [ETL pipeline](sde-etl-pipeline)
     * [Mermaid Diagram Sandbox](sde-mermaid)
+    * [Taxonomy DB Schema](sde-db-taxonomy)
