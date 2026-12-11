@@ -1,6 +1,7 @@
-this is a table of all IAWA features for hardwood ID as described in the [1989 IAWA Hardwood List](https://insidewood |lib |ncsu |edu/extras/insidewood/IAWA |Hardwood |List |pdf)
+this is a table of all IAWA features for hardwood ID as described in the [1989 IAWA Hardwood List](https://insidewood.lib.ncsu.edu/extras/insidewood/IAWA.Hardwood.List.pdf) and [2004 IAWA Softwood List](https://insidewood.lib.ncsu.edu/extras/insidewood/01_IAWA-Softwood_List.pdf)
 
-page numbers refer to the page in the IAWA list where the feature is described |  The features are grouped by anatomical category, and each feature has a unique number for reference in InsideWood queries |
+page numbers refer to the page in the IAWA list where the feature is described.
+The features are grouped by anatomical category, and each feature has a unique number for reference in InsideWood queries.
 
 B&F = Brazier and Franklin region numbers are used in IAWA documentation to specify the geographical distribution of a wood sample.
 
