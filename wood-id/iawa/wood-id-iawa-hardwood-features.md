@@ -296,3 +296,270 @@ IAWA # | IAWA Item Description | Page
  219 | Splinter burns to a full ash: Colour of ash yellow-brown
  220 | Splinter burns to a full ash: Colour of ash other than above
  221 | Splinter burns to a partial ash
+
+---
+
+Category | IAWA Hardwood Feature Numbers
+--- | ---
+Growth rings distinct | 1, 2
+Vessel porosity | 3, 4, 5
+Vessel arrangement | 6, 7, 8
+Vessel grouping | 9, 10, 11
+Vessel outline | 12
+Perforation plate | 13, 14, 15, 16, 17, 18, 19
+Intervessel pit arrangement and size | 20, 21, 22, 23, 24, 25, 26, 27, 28
+Vestured pit | 29
+Vessel–ray pitting | 30, 31, 32, 33, 34, 35
+Helical thickening | 36, 37, 38, 39
+Vessel lumina mean tangential diameter | 40, 41, 42, 43, 44, 45
+Vessel per square millimeter | 46, 47, 48, 49, 50, 51
+Vessel mean element length | 52, 53, 54, 55
+Vessel deposits | 56, 57, 58
+Vesselless | 59
+Tracheid vascular/vasicentric | 60
+Ground tissue fiber | 61, 62, 63, 64
+Septate fibre and parenchyma-like fibre band | 65, 66, 67
+Fibre wall thickness | 68, 69, 70
+Mean fiber length | 71, 72, 73, 74
+Axial parenchyma | 75
+Apotracheal axial parenchyma | 76, 77
+Paratracheal axial parenchyma | 78, 79, 80, 81, 82, 83, 84
+Banded parenchyma | 85, 86, 87, 88, 89
+Axial parenchyma cell type/strand length | 90, 91, 92, 93, 94, 95
+Ray width | 96, 97, 98, 99, 100
+Aggregate rays | 101
+Ray heigth | 102
+Rays of two distinct sizes | 103
+Ray cellular composition | 104, 105, 106, 107, 108, 109
+Sheath cell | 110
+Tile cell | 111
+Perforated ray cell | 112
+Disjunctive ray parenchyma cell wall | 113
+Rays per millimetre | 114, 115, 116
+Wood rayless | 117
+Storied structure | 118, 119, 120, 121, 122, 123
+Oil and mucilage cells | 124, 125, 126
+Intercellular canals | 127, 128, 129, 130, 131
+Tubes / tubules | 132
+Cambial variants | 133, 134, 135
+Prismatic crystals | 136, 137, 138, 139, 140, 141, 142, 143
+Druse | 144, 145, 146, 147, 148
+Other crystal types | 149, 150, 151, 152, 153
+Other diagnostic crystal features | 154, 155, 156, 157, 158
+Silica | 159, 160, 161, 162, 163
+Geographical distribution | 164, 165, 166, 167, 168, 169, 170, 171, 172, 173, 174, 175, 176, 177, 178, 179, 180, 181, 182, 183, 184, 185, 186, 187, 188
+Habit | 189, 190, 191
+Wood of commercial importance | 192
+Specific gravity | 193, 194, 195
+Heartwood color | 196, 197, 198, 199, 200, 201, 202
+Odor | 203
+Heartwood fluorescence | 204
+Water & ethanol extracts: fluorescence & colour | 205, 206, 207, 208, 209, 210, 211, 212, 213, 214
+Froth test | 215
+Chrome Azurol-S test | 216
+Burning splinter test | 217, 218, 219, 220, 221
+
+Category | IAWA Softwood Feature Numbers
+--- | ---
+
+IAWA # | IAWA Item Description | Page
+--- | --- | ---
+| | **Growth rings** | 234
+ 1 | Growth ring boundaries distinct |
+ 2 | Growth ring boundaries indistinct or absent |
+| | **Vessels** | 236
+| | *Porosity* | 236
+ 3 | Wood ring-porous
+
+
+|  | **Geographical distribution** | 12
+ 1 | Europe and temperate Asia (Brazier and Franklin region 74)
+ 2 | Europe, excl. Mediterranean
+ 3 | Mediterranean incl. Northern Africa and Middle East
+ 4 | Temperate Asia (China, Japan, Russia)
+ 5 | Central South Asia (Brazier and Franklin region 75)
+ 6 | India, Pakistan, Sri Lanka
+ 7 | Burma (Myanmar)
+ 8 | Southeast Asia and the Pacific (Brazier and Franklin region 76)
+ 9 | Thailand, Laos, Vietnam, Cambodia (Indochina)
+10 | Indomalesia (Indonesia, Philippines, Malaysia, Brunei, Singapore, Papua New Guinea, and Solomon Islands)
+11 | Pacific Islands (incl. New Caledonia, Samoa, Hawaii, and Fiji)
+12 | Australia and New Zealand (Brazier and Franklin region 77)
+13 | Australia
+14 | New Zealand
+15 | Tropical mainland Africa and adjacent islands (Brazier and Franklin region 78)
+16 | Tropical Africa
+17 | Madagascar, Mauritius, Reunion and Comores
+18 | Southern Africa (south of the Tropic of Capricorn) (Brazier and Franklin region 79)
+19 | North America (north of Mexico) (Brazier and Franklin region 80)
+20 | Neotropics and temperate Brazil (Brazier and Franklin region 81)
+21 | Mexico and Central America
+22 | Caribbean
+23 | Tropical South America
+24 | Southern Brazil
+25 | Temperate South America including Argentina, Chile, Uruguay and southern Paraguay (Brazier and Franklin region 82)
+| | **PHYSICAL PROPERTIES**
+
+| | Heartwood colour | 12
+26 | Brown or shades of brown
+27 | Red or shades of red
+28 | Yellow or shades of yellow
+29 | Light coloured (whitish, creamy, grey)
+30 | Purple or shades of purple
+31 | Other than above (specify)
+Difference between heartwood and sapwood colour | 14
+32 | Heartwood colour similar to sapwood colour
+33 | Heartwood colour distinct from sapwood colour
+| | Presence of heartwood with colour streaks — p. 14
+34 | Heartwood with streaks
+| | Presence of a distinct odour — p. 14
+35 | Odour distinct (specify)
+| | Average air-dry density / basic specific gravity — p. 15
+36 | … < g/cm3 >
+| | Average air-dry density [g/cm3] (categories) — p. 15
+37 | Less than 0.48 g/cm3
+38 | 0.48–0.60 g/cm3
+39 | Above 0.60 g/cm3
+| | **GROWTH RINGS**
+| | Presence of growth ring boundaries | 16
+40. Growth ring boundaries distinct
+41. Growth ring boundaries indistinct or absent
+Transition from earlywood to latewood — p. 16
+42. Abrupt
+43. Gradual
+TRACHEIDS
+Tracheid pitting in radial walls (in earlywood only) — p. 19
+44. (predominantly) Uniseriate
+45. (predominantly) Two or more seriate
+Arrangement of (two or more seriate) tracheid pitting in radial walls (earlywood only) — p. 19
+46. Opposite
+47. Alternate
+Organic deposits (in heartwood tracheid
+Organic deposits (in heartwood tracheids) — p. 21
+48. Present
+Average tracheid length — p. 22
+49. … < μm >
+Average tracheid length (size classes) — p. 22
+50. Short (less than 3000 μm)
+51. Medium (3000 to 5000 μm)
+52. Long (over 5000 μm)
+Intercellular spaces throughout the wood (in transverse section) — p. 23
+53. Present
+Latewood tracheid wall thickness — p. 24
+54. Thin-walled (double wall thickness less than radial lumen diameter)
+55. Thick-walled (double wall thickness larger than radial lumen diameter)
+Torus (pits in earlywood tracheids only) — p. 25
+56. Present
+57. Scalloped
+Torus extensions — p. 26
+58. Present
+Pits with notched borders — p. 28
+59. Present
+Warty layer (visible under the light microscope) — p. 28
+60. Present
+HELICAL AND OTHER WALL THICKENINGS
+Helical thickenings in tracheids — p. 30
+Helical thickenings in longitudinal tracheids (presence) — p. 32
+61. Present
+Helical thickenings (in longitudinal tracheids - location) — p. 32
+62. Present throughout the growth increment
+63. Well developed only in earlywood
+64. Well developed only in latewood
+Helical thickenings (in longitudinal tracheids - whether single or grouped) — p. 32
+65. Single
+66. Grouped (double or triple)
+Helical thickenings (in longitudinal tracheids - spacing, earlywood tracheids only) —
+p. 32
+67. Narrowly spaced (number of coils more than 120 per mm)
+68. Widely spaced (number of coils less than 120 per mm)
+Helical thickenings in ray tracheids — p. 33
+69. Commonly present
+70. (present but) Rare
+Callitroid thickenings — p. 34
+71. Present
+AXIAL PARENCHYMA
+Axial parenchyma (excl. epithelial and subsidiary cells of intercellular canals) — p. 35
+72. Present
+Arrangement of axial parenchyma — p. 37
+73. Diffuse (evenly scattered throughout the entire growth increment)
+74. Tangentially zonate
+75. Marginal
+Transverse end walls — p. 39
+76. Smooth
+77. Irregularly thickened
+78. Beaded or nodular
+RAY COMPOSITION
+Ray tracheids — p. 40
+79. Commonly present
+80. Absent or very rare
+Cell walls of ray tracheids — p. 43
+81. Smooth
+82. Dentate
+83. Reticulate
+Ray tracheid pit borders angular or with dentate thickenings (radial section, Larix
+& Picea only) — p. 45
+84. Present
+End walls of ray parenchyma cells — p. 47
+85. Smooth (unpitted)
+86. Distinctly pitted
+Horizontal walls of ray parenchyma cells — p. 48
+87. Smooth (unpitted)
+88. Distinctly pitted
+Indentures — p. 49
+89. Present
+CROSS-FIELD PITTING
+Cross-field pitting (according to Phillips 1948, amended by Vogel 1995) — p. 51
+90. “Window-like” (fenestriform)
+91. Pinoid
+92. Piceoid
+93. Cupressoid
+94. Taxodioid
+95. Araucarioid
+IAWA List of microscopic features for softwood identification 9
+Number of pits per cross-field (earlywood tracheids only) — p. 54
+96. … < number per crossfield >
+Number of pits per cross-field (earlywood only – categories) — p. 54
+97. (large window-like) 1–2
+98. 1–3
+99. 3–5
+100. 6 or more
+RAY SIZE
+Average ray height — p. 55
+101. … < μm >
+Average ray height (number of cells) — p. 57
+102. Very low (up to 4 cells)
+103. Medium (5 to 15 cells)
+104. High (from 16 to 30 cells)
+105. Very high (more than 30 cells)
+Average fusiform ray height — p. 57
+106. … < μm >
+Ray width (cells) — p. 57
+107. Exclusively uniseriate
+108. 2–3-seriate in part
+INTERCELLULAR CANALS
+Axial intercellular (resin) canals — p. 58
+109. Present
+Radial intercellular (resin) canals — p. 60
+110. Present
+Traumatic (resin) canals (axial, radial) — p. 60
+111. Present
+Average diameter of normal axial intercellular canals — p. 60
+112. Tangential diameter, delimited by epithelial cells (Method A) < μm >
+113. Tangential diameter of entire resin canal complex (Method B) < μm >
+114. Radial diameter, delimited by epithelial cells (Method C) < μm >
+Average diameter of normal radial intercellular canals — p. 62
+115. … < μm >
+Epithelial cells (of intercellular canals) — p. 62
+| | 116 | Thick-walled
+| | 117 | Thin-walled
+MINERAL INCLUSIONS
+| | Crystals | 65
+118 | Present
+| | Type of crystals | 65
+119 | Prismatic
+120 | Druses
+121 | Other forms (specify)
+| | Crystals located in | 65
+122 | Rays
+123 | Axial parenchyma
+124 | Cells associated with intercellular canals
