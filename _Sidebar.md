@@ -14,7 +14,7 @@
   * [Glossary](wood-id-glossary)
   * IAWA Resources
     * [Glossary](wood-id-iawa-glossary)
-    * [Hardwood Features](wood-id-iawa-hardwood-features)
+    * [Wood Features](wood-id-iawa-wood-features)
     * [InsideWood DB](wood-id-iawa-insidewood)
     * [Softwood Features](wood-id-iawa-softwood-features)
   * [Macroscopic Features](wood-id-macro-feature)

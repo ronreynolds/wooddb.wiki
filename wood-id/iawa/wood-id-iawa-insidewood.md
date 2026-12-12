@@ -16,7 +16,7 @@ A typical query enters space-delimited alphanumeric codes, such as `1p 5p 13r 22
 - minute intervessel pits CAN BE absent (`24a`), 
 - bordered vessel-ray pits MUST BE absent (`30e`).
 
-all these codes are laid out in [IAWA Hardwood Features](wood-id-iawa-hardwood-features) and [IAWA Softwood Features](wood-id-iawa-softwood-features).
+all these codes are laid out in [IAWA Wood Features](wood-id-iawa-wood-features) and [IAWA Softwood Features](wood-id-iawa-softwood-features).
 
 ## Diagnostic IAWA Microscopic Features in the InsideWood Hardwood Database
 from just below [here](https://casrai.org/guides/insidewood#sources)
