@@ -17,6 +17,24 @@
 - For practical tree ID, **Family → Genus → Species** is where the action is.
 - Sub-ranks (subfamily *-oideae*, tribe *-eae*, section, variety, form) exist but are rarely used in field work.
 
+## sp. vs spp. vs ssp.
+They refer to different things entirely — the first two are placeholders for an unspecified species name, the third is a taxonomic rank:
+
+| Abbreviation | Stands for | Meaning | Example |
+|---|---|---|---|
+| **sp.** | *species* (singular) | **One** unspecified species in the genus | *Pinus* sp. = one pine, which one unknown |
+| **spp.** | *species* (plural) | **Multiple** (two or more) species in the genus, discussed collectively | *Pinus* spp. = several pines as a group |
+| **ssp.** (or **subsp.**) | *subspecies* | A **rank below species** — a named infraspecific taxon | *Pinus strobus* ssp. *michauxiana* |
+
+**Key distinctions:**
+
+- **sp. vs. spp.** — both follow a genus name and mean "species not specified." The only difference is number: one vs. several. (The doubled *p* is the standard Latin convention for pluralizing an abbreviation, same as *p.* / *pp.* for pages.)
+- **ssp. is not the plural of sp.** — it's a completely different word (*subspecies*) that happens to look similar. It follows a **full binomial** (genus + species epithet), never a bare genus name.
+- **Formatting:** The genus (and species epithet) is italicized; **sp.**, **spp.**, and **ssp.** are set in **roman (upright) type** with a trailing period.
+
+**Quick mnemonic:** *sp.* and *spp.* point **up** (from species to genus level, saying "we only got to genus"); *ssp.* points **down** (from species to a finer division within it).
+
+
 
 # hardwoods, softwoods, monocots?  (palms, bamboo, etc)
 | Group | Taxon position | True wood? | Key feature |
