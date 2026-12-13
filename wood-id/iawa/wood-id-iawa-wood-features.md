@@ -5,7 +5,7 @@ The features are grouped by category, and each feature has a unique number for r
 B&F = Brazier and Franklin region numbers are used in IAWA documentation to specify the geographical distribution of a wood sample.
 
 ## Hardwood Features
-# | IAWA Feature Description | Category
+| # | IAWA Feature Description | Category
 ---: | --- | ---
  1 | Growth ring boundaries distinct | **Growth rings**
  2 | Growth ring boundaries indistinct or absent |
